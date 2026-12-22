@@ -1,4 +1,4 @@
-const C = 'hadyr-v4';
+const C = 'hadyr-v5';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => {
